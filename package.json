@@ -89,7 +89,7 @@
     "@stylistic/eslint-plugin": "5.10.0",
     "eslint": "10.14.0",
     "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-perfectionist": "5.13.0",
+    "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-unicorn": "79.0.0"
   },
   "devDependencies": {
