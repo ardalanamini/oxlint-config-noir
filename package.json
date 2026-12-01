@@ -99,7 +99,7 @@
     "@types/node": "26.6.6",
     "is-ci": "4.1.0",
     "lefthook": "2.2.2",
-    "oxlint-tsgolint": "7.0.2005",
+    "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   }
 }
